@@ -1,5 +1,4 @@
-
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSqxWkRUyDqmV_kTsn-oKT90PNCbTsempGAdocXhPtiMKw6KwVJ)
+![](https://66.media.tumblr.com/bf4dd03846df464e847cbef5e02661ec/tumblr_puee8y9EIl1yqlis1o1_400.gifv)
 
 # Complex Function Ex1 OOP
 
