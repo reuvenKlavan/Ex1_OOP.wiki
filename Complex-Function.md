@@ -1,6 +1,6 @@
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSqxWkRUyDqmV_kTsn-oKT90PNCbTsempGAdocXhPtiMKw6KwVJ)
 
-# The Copmplex Function
+# The Complex Function
 
 ## The Complex function can recive any kind of complex function with the operators deataild below. the comlex function can be represented by four ways:
 1. An operator and two Complex Functions in parenthesis with a comma bitween them.
