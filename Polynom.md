@@ -1,5 +1,4 @@
-![](https://i.pinimg.com/originals/ce/60/19/ce6019c231b121de53716c86bcb47238.jpg)
-
+<a href="https://fontmeme.com/star-wars-font/"><img src="https://fontmeme.com/permalink/191212/53ab14666e6719dc4539dfa378b50ee0.png" alt="star-wars-font" border="0"></a>
 # The Polynom 
 
 The polynom class represents a Polynom with add, multiply functionality witch can receive any kind of addition and subtraction of monom type objects of the form "ax^b + cx^d +e" while 'a','c' and 'e' belongs to the real numbers, and 'b' and 'd' belong to the natural numbers.
