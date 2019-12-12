@@ -1,5 +1,4 @@
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTaU-9_ruVl90fe9bHGSfeEiZJt8vop7Xqto8wxuQB-UiB_w-cO)
-
+<a href="https://fontmeme.com/star-wars-font/"><img src="https://fontmeme.com/permalink/191212/10efbe9f13d1082a923a0b6de85f11d2.png" alt="star-wars-font" border="0"></a>
 # The GUI class
 
 The GUI class uses StdDraw by Robert Sedgewick and Kevin Wayne from Princeton University.
