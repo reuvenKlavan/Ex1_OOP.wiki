@@ -1,5 +1,4 @@
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSqxWkRUyDqmV_kTsn-oKT90PNCbTsempGAdocXhPtiMKw6KwVJ)
-
+<a href="https://fontmeme.com/star-wars-font/"><img src="https://fontmeme.com/permalink/191212/b73fa529d2bec98140b00815530b786b.png" alt="star-wars-font" border="0"></a>)
 # The Complex Function
 
 ## The Complex function can recive any kind of complex function with the operators deataild below. the comlex function can be represented by four ways:
