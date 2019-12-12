@@ -1,5 +1,4 @@
-![](https://www.officelovin.com/wp-content/uploads/2017/06/monom.jpg)
-
+<a href="https://fontmeme.com/star-wars-font/"><img src="https://fontmeme.com/permalink/191212/c2686f812a77dd9e53dccb22490a76c8.png" alt="star-wars-font" border="0"></a>
 # The Monom
 
 The Monom class can receive any symple monom of the form "+-ax^b" while 'a' belongs to the real numbers and 'b' belongs to the Natural numbers.
